@@ -1,0 +1,99 @@
+.reservation {
+  padding: 100px 2rem;
+  background-image: url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1920');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.reservation::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.reservation-container {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.reservation-content {
+  background: rgba(26, 26, 26, 0.9);
+  padding: 4rem;
+  border: 2px solid #d4af37;
+}
+
+.reservation-content h2 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-align: center;
+}
+
+.reservation-content .divider {
+  width: 80px;
+  height: 3px;
+  background: #d4af37;
+  margin: 1.5rem auto;
+}
+
+.reservation-content p {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #d4af37;
+  color: #fff;
+  font-size: 1rem;
+}
+
+form input::placeholder {
+  color: #999;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+form button {
+  width: 100%;
+  padding: 1rem;
+  background: #d4af37;
+  border: none;
+  color: #000;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  letter-spacing: 2px;
+}
+
+form button:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .reservation-content {
+    padding: 2rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
